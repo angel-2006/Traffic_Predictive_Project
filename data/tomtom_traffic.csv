@@ -2265,3 +2265,4 @@ timestamp,currentSpeed,freeFlowSpeed,currentTravelTime,freeFlowTravelTime,confid
 2026-12-01 19:42:19,34,34,512,512,False,1.0,0,Low
 2026-12-02 15:47:22,31,35,562,497,False,0.8857,65,Low
 2026-12-03 17:32:41,29,33,600,528,False,0.8788,72,Low
+2026-12-04 09:16:58,23,35,757,497,False,0.6571,260,Medium
