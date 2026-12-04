@@ -2242,3 +2242,4 @@ currentSpeed,freeFlowSpeed,speed_ratio,delay_seconds,roadClosure,congestion_labe
 31,35,0.8857,65,0,Low
 29,33,0.8788,72,0,Low
 23,35,0.6571,260,0,Medium
+34,34,1.0,0,0,Low
